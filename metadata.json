@@ -1,0 +1,6 @@
+{
+  "name": "EchoBeat",
+  "description": "Music streaming app with offline playback and synchronized AI lyrics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
